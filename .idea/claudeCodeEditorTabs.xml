@@ -9,11 +9,13 @@
     </option>
     <option name="sessionPaths">
       <map>
+        <entry key="073e62b2-2911-49db-aeb7-f395bb8f4b5d" value="/sessions/a06aec53-5fcc-4258-97a0-7dd7e605afc3" />
         <entry key="1177453f-0cec-40f4-881b-25383592b0cc" value="/sessions/7e431179-84a1-47cc-aad7-cc9d2872b6d0" />
       </map>
     </option>
     <option name="sessionTitles">
       <map>
+        <entry key="073e62b2-2911-49db-aeb7-f395bb8f4b5d" value="Iterator module from design_patterns" />
         <entry key="1177453f-0cec-40f4-881b-25383592b0cc" value="Bridge pattern implementation and extension" />
       </map>
     </option>
